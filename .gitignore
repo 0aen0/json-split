@@ -41,3 +41,4 @@ Thumbs.db
 # Test files
 test_*.json
 *_test_*.json
+qwen_resume.cmd
